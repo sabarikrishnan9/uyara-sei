@@ -1,0 +1,11 @@
+{
+  "name": "uyara-sei",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Uyara Sei NGO web app — Providing support for growth and success (UI only)",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}

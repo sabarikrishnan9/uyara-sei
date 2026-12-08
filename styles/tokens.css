@@ -1,0 +1,31 @@
+:root {
+  /* Core 4-Color Brand Palette: White, Black, Water Blue, Yellow Sun */
+  --white: #ffffff;
+  --surface-ice: #f2f9ff;
+  --surface-warm: #fffdf0;
+  --border-subtle: #e2edf7;
+
+  --black: #0b0f14;
+  --black-elevated: #141b24;
+  --ink-body: #25303d;
+  --ink-muted: #556476;
+
+  --water-blue: #0ea5e9;
+  --water-blue-deep: #0284c7;
+  --water-blue-dark: #0369a1;
+  --water-blue-soft: #e0f2fe;
+
+  --sun-yellow: #facc15;
+  --sun-yellow-hover: #eab308;
+  --sun-yellow-bright: #fde047;
+  --sun-yellow-soft: #fef9c3;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 9999px;
+
+  --shadow-card: 0 12px 32px -8px rgba(11, 15, 20, 0.08);
+  --shadow-sun: 0 10px 26px -6px rgba(250, 204, 21, 0.55);
+  --shadow-blue: 0 12px 28px -8px rgba(14, 165, 233, 0.24);
+}
