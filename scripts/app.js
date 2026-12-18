@@ -254,7 +254,7 @@ function renderDonationPanel(container, { nextStep = 2 } = {}) {
   container.innerHTML = `
     <div class="donation-panel">
       <div class="dp-header">
-        <h3 class="dp-title">Make a Pledge</h3>
+        <h3 class="dp-title">Support</h3>
         <div class="dp-controls-right">
           <button
             type="button"
@@ -291,7 +291,7 @@ function renderDonationPanel(container, { nextStep = 2 } = {}) {
           class="freq-tab ${state.frequency === 'one-time' ? 'is-active' : ''}"
           data-frequency="one-time"
         >
-          Give Once
+          Once
         </button>
         <button
           type="button"
@@ -303,8 +303,6 @@ function renderDonationPanel(container, { nextStep = 2 } = {}) {
           Monthly
         </button>
       </div>
-
-      <div class="cause-pills">${causePillsHtml}</div>
 
       <div class="amount-grid">${amountCardsHtml}</div>
 
