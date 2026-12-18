@@ -1,6 +1,6 @@
 export const NGO_INFO = {
   name: 'Uyara Sei',
-  tamilSubtitle: 'உயர செய் • Rise Higher',
+  tamilSubtitle: 'உயர செய்',
   mission: 'Providing support for growth and success',
   yearsActive: 2,
   phoneDisplay: '91500 30069',
@@ -14,35 +14,12 @@ export const CURRENCIES = {
     sliderMax: 15000,
     sliderStep: 100,
     unitCost: 500,
-    nudges: [250, 500, 1000],
+    nudges: [500, 1000],
     amounts: [
-      {
-        value: 500,
-        label: 'Growth Starter',
-        impact: 'Provides essential learning guides & growth stationery for 1 student.',
-      },
-      {
-        value: 1500,
-        label: 'Most Chosen',
-        popular: true,
-        impact: 'Sponsors 1 month of structured mentorship & skill-building sessions.',
-      },
-      {
-        value: 3500,
-        label: 'Skill Accelerator',
-        impact: 'Equips 1 young builder with a complete career readiness toolkit.',
-      },
-      {
-        value: 7500,
-        label: 'Success Fellowship',
-        impact: 'Supports a 3-month growth cohort for 3 learners from start to placement.',
-      },
-    ],
-    milestones: [
-      { threshold: 500, title: 'Learning Kit', icon: '📘' },
-      { threshold: 1500, title: '1-on-1 Mentorship', icon: '🧭' },
-      { threshold: 3500, title: 'Career Toolkit', icon: '💼' },
-      { threshold: 7500, title: 'Cohort Sponsor', icon: '☀' },
+      { value: 500, impact: 'Learning kit for 1 student.' },
+      { value: 1500, popular: true, impact: '1 month of guided mentorship.' },
+      { value: 3500, impact: 'Career readiness toolkit for 1 youth.' },
+      { value: 7500, impact: '3-month growth cohort for 3 learners.' },
     ],
   },
   USD: {
@@ -51,88 +28,19 @@ export const CURRENCIES = {
     sliderMax: 300,
     sliderStep: 5,
     unitCost: 15,
-    nudges: [10, 25, 50],
+    nudges: [10, 25],
     amounts: [
-      {
-        value: 15,
-        label: 'Growth Starter',
-        impact: 'Provides essential learning guides & growth stationery for 1 student.',
-      },
-      {
-        value: 35,
-        label: 'Most Chosen',
-        popular: true,
-        impact: 'Sponsors 1 month of structured mentorship & skill-building sessions.',
-      },
-      {
-        value: 75,
-        label: 'Skill Accelerator',
-        impact: 'Equips 1 young builder with a complete career readiness toolkit.',
-      },
-      {
-        value: 150,
-        label: 'Success Fellowship',
-        impact: 'Supports a 3-month growth cohort for 3 learners from start to placement.',
-      },
-    ],
-    milestones: [
-      { threshold: 15, title: 'Learning Kit', icon: '📘' },
-      { threshold: 35, title: '1-on-1 Mentorship', icon: '🧭' },
-      { threshold: 75, title: 'Career Toolkit', icon: '💼' },
-      { threshold: 150, title: 'Cohort Sponsor', icon: '☀' },
+      { value: 15, impact: 'Learning kit for 1 student.' },
+      { value: 35, popular: true, impact: '1 month of guided mentorship.' },
+      { value: 75, impact: 'Career readiness toolkit for 1 youth.' },
+      { value: 150, impact: '3-month growth cohort for 3 learners.' },
     ],
   },
 };
 
 export const CAUSE_OPTIONS = [
-  {
-    id: 'general',
-    title: 'Where Growth Needs It Most',
-    short: 'All Programs',
-  },
-  {
-    id: 'mentorship',
-    title: 'Learning & Mentorship Bridges',
-    short: 'Mentorship',
-  },
-  {
-    id: 'skills',
-    title: 'Skill & Career Readiness',
-    short: 'Skill Building',
-  },
-  {
-    id: 'community',
-    title: 'Community Upliftment Circles',
-    short: 'Community',
-  },
-];
-
-export const INITIAL_SUPPORTERS = [
-  {
-    id: 'sup-1',
-    name: 'Ananya R. [Sample]',
-    amountText: '₹1,500',
-    frequency: 'Monthly',
-    cause: 'Learning & Mentorship Bridges',
-    note: 'Wishing every learner steady growth!',
-    timeAgo: '12 mins ago',
-  },
-  {
-    id: 'sup-2',
-    name: 'Praveen K. [Sample]',
-    amountText: '₹3,500',
-    frequency: 'One-time',
-    cause: 'Skill & Career Readiness',
-    note: 'Proud to support 2 years of Uyara Sei.',
-    timeAgo: '1 hour ago',
-  },
-  {
-    id: 'sup-3',
-    name: 'Meenakshi V. [Sample]',
-    amountText: '₹500',
-    frequency: 'Monthly',
-    cause: 'Where Growth Needs It Most',
-    note: 'Small steps create big futures.',
-    timeAgo: '3 hours ago',
-  },
+  { id: 'general', title: 'All Growth Programs', short: 'All' },
+  { id: 'mentorship', title: 'Mentorship', short: 'Mentorship' },
+  { id: 'skills', title: 'Skill Labs', short: 'Skills' },
+  { id: 'community', title: 'Community Circles', short: 'Community' },
 ];
